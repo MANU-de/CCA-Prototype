@@ -1,0 +1,53 @@
+# --- Sensitive files / secrets ---
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+*.ovpn
+*.kubeconfig
+*credentials*.json
+secrets.*
+secret.*
+
+# --- Python virtual environments ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Python cache / build artifacts ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# --- Logs / runtime / local DB ---
+*.log
+*.pid
+*.sqlite
+*.sqlite3
+*.db
+cca_chroma/
+
+# --- IDE / OS files ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
