@@ -23,7 +23,7 @@ with st.sidebar:
     st.divider()
     st.subheader("System Architecture")
     st.info("""
-    - **Engine:** Gemini 1.5 Flash
+    - **Engine:** Gemini 3 Flash Preview
     - **Memory:** ChromaDB (Semantic)
     - **Search:** Tavily (Real-time)
     - **Logic:** LangGraph Orchestrator
